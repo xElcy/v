@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>荘園記録室</title>
+<style>
+body{margin:15vh auto;padding:0 24px;max-width:31rem;color:#eee7d9;background:#0e1016;font:16px/1.9 system-ui,sans-serif}
+h1{font:26px serif;color:#e6c790;letter-spacing:.14em}
+</style>
+<script>
+// Only hand a complete code to the scoreboard on this same origin.
+function enter(){
+ const code=location.hash.slice(1);
+ if(/^[A-Za-z0-9_-]{22}$/.test(code))location.replace("/manor-cup/#~"+code);
+}
+window.addEventListener("hashchange",enter);
+enter();
+</script>
+</head>
+<body>
+<h1>荘園記録室</h1>
+<p>大会を開くには、主催者から届いたリンクを # 以降も含めて開いてください。</p>
+<noscript>ブラウザで JavaScript を有効にしてください。</noscript>
+</body>
+</html>
